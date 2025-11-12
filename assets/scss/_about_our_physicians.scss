@@ -1,0 +1,524 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: 'MyCustomFont1';
+    src: url('/assets/fonts/SpaceGrotesk-VariableFont_wght.ttf');
+}
+
+@font-face {
+    font-family: 'MyCustomFont2';
+    src: url('/assets/fonts/Manrope-VariableFont_wght.ttf');
+}
+
+:root {
+    --font1: 'MyCustomFont1', sans-serif;
+    --font2: 'MyCustomFont2', sans-serif;
+}
+
+.container {
+    max-width: 1770px;
+    width: 100%;
+    height: fit-content;
+    margin: 0 auto;
+}
+
+@mixin display($direction, $justify, $align, $gap) {
+    display: flex;
+    flex-direction: $direction;
+    justify-content: $justify;
+    align-items: $align;
+    gap: $gap;
+}
+
+#about_our_physicians {
+    width: 100%;
+
+    .container {
+        .expert_doctor {
+            border-radius: 32px;
+            background: #E9EAF14D;
+            margin: 220px 0 80px 0;
+            overflow: hidden;
+
+            .expert_doctor_wrapper {
+                padding: 80px;
+                display: flex;
+                flex-direction: column;
+                gap: 220px;
+
+                .expert_doctor_header {
+                    position: relative;
+
+                    .expert_doctor_bg {
+                        position: absolute;
+                        top: 0;
+                        left: 50%;
+                        transform: translatex(-50%);
+                        width: 338px;
+                        height: 338px;
+                        background: radial-gradient(circle, rgba(109, 195, 28, 0.7) 0%, rgba(109, 195, 28, 0.2) 40%, transparent 70%);
+                        filter: blur(110px);
+                        z-index: 1;
+
+                    }
+                    .expert_doctor_content {
+                        @include display(column, center, center, 16px);
+
+                        p {
+                            font-family: var(--font1);
+                            color: #3C6B0F;
+                            font-size: 24px;
+                            font-weight: 400;
+                            line-height: 36px;
+                            letter-spacing: 0%;
+
+                        }
+
+                        h3 {
+                            font-family: var(--font1);
+                            color: #202020;
+                            font-size: 56px;
+                            font-weight: 700;
+                            line-height: 80px;
+                            letter-spacing: 0%;
+
+                        }
+                    }
+                }
+
+                .expert_doctor_card {
+                    @include display(row, space-around, center, 0);
+
+                    .expert_card {
+                        width: 525px;
+                        height: fit-content;
+                        border-radius: 24px;
+                        background-color: #E9EAF1;
+                        @include display(column, center, center, 0);
+
+
+                        .expert_img {
+                            position: relative;
+                            width: 100%;
+                            aspect-ratio: 1/1.161;
+
+                            img {
+                                position: absolute;
+                                left: 50%;
+                                bottom: 0;
+                                transform: translateX(-50%);
+                                z-index: 1;
+
+
+                            }
+
+                        }
+
+                        &:last-child {
+                            .expert_img {
+                                width: 100%;
+                                aspect-ratio: 1/1.316;
+
+                                img {}
+                            }
+                        }
+
+                        .expert_info {
+                            @include display(column, center, flex-start, 24px);
+                            background-color: #68749F;
+                            border-bottom-left-radius: 24px;
+                            border-bottom-right-radius: 24px;
+                            padding: 24px;
+
+                            .expert_card_text {
+                                @include display(column, center, flex-start, 4px);
+
+                                >div>h4 {
+                                    font-family: var(--font1);
+                                    color: #FFFFFF;
+                                    font-size: 24px;
+                                    font-weight: 400;
+                                    line-height: 36px;
+                                    letter-spacing: 0%;
+
+                                }
+
+                                >div>p {
+                                    font-family: var(--font1);
+                                    color: #FFFFFF;
+                                    size: 14px;
+                                    font-weight: 400;
+                                    line-height: 130%;
+                                    letter-spacing: 0%;
+
+                                }
+
+                            }
+
+                            .expert_btn {
+                                @include display(row, center, center, 12px);
+
+                                .learn_btn {
+                                    .btn {
+                                        display: flex;
+                                        padding: 23px 62px;
+                                        color: #FFFFFF;
+                                        background-color: #1E3070;
+                                        border-radius: 8px;
+                                        font-family: var(--font1);
+                                        font-size: 18px;
+                                        font-weight: 500;
+                                        line-height: 100%;
+                                        letter-spacing: 0%;
+                                        gap: 10px;
+                                        border: 1px solid #1E3070;
+
+                                        &:hover {
+                                            border: 1.4px solid #1E3070;
+                                            background-color: #E9EAF1;
+                                            color: #031215;
+
+                                        }
+
+                                    }
+
+                                }
+
+                                .expert_book_btn {
+                                    .btn {
+                                        display: flex;
+                                        padding: 23px 68px;
+                                        color: #FFFFFF;
+                                        background-color: #1E3070;
+                                        border-radius: 8px;
+                                        font-family: var(--font1);
+                                        font-size: 18px;
+                                        font-weight: 500;
+                                        line-height: 100%;
+                                        letter-spacing: 0%;
+                                        gap: 10px;
+                                        border: 1px solid #1E3070;
+
+                                        &:hover {
+                                            border: 1.4px solid #1E3070;
+                                            background-color: #E9EAF1;
+                                            color: #031215;
+                                        }
+
+                                    }
+
+                                }
+                            }
+
+                        }
+
+
+                    }
+
+
+
+                }
+
+            }
+        }
+    }
+}
+
+
+#book_session_section {
+    .container {
+
+        .book_session {
+            width: 100%;
+            margin-top: 80px;
+
+            .book_session_wrapper {
+                @include display(column, center, flex-start, 32px);
+                padding: 48px;
+                border-radius: 32px;
+                background-color: #F0F9E880;
+
+                .book_img {
+                    width: 100%;
+                    aspect-ratio: 1/0.4534;
+
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+
+                }
+
+                .book_text {
+                    h2 {
+                        font-family: var(--font1);
+                        font-size: 44px;
+                        font-weight: 700;
+                        line-height: 62px;
+                        letter-spacing: 0%;
+                        color: #1E3070;
+                    }
+                }
+
+                .book_btn {
+                    align-self: center;
+
+                    .btn {
+                        display: inline-block;
+                        padding: 22px 43px;
+                        background-color: #1E3070;
+                        color: #FFFFFF;
+                        border: 1px solid #1E3070;
+                        border-radius: 8px;
+                        font-family: var(--font1);
+                        font-weight: 500;
+                        font-size: 18px;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+
+                        &:hover {
+                            border: 1.4px solid #1E3070;
+                            background-color: #E9EAF1;
+                            color: #031215;
+                        }
+                    }
+                }
+            }
+
+        }
+
+    }
+
+}
+//------responsive----
+
+@media screen and (max-width: 570px){
+    #about_our_physicians {
+    width: 100%;
+
+    .container {
+        .expert_doctor {
+            border-radius: 32px;
+            background: #E9EAF14D;
+            margin: 120px 0 80px 0;
+            overflow: hidden;
+
+            .expert_doctor_wrapper {
+                padding: 40px 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 120px;
+
+                .expert_doctor_header {
+                    position: relative;
+
+                    .expert_doctor_bg {
+                       
+
+                    }
+                    .expert_doctor_content {
+                        @include display(column, center, center, 16px);
+
+                        p {                           
+                            font-size: 18px;                         
+                            line-height: 28px;                           
+                        }
+
+                        h3 {                           
+                            font-size: 32px;                          
+                            line-height: 48px;                            
+                        }
+                    }
+                }
+
+                .expert_doctor_card {
+                    @include display(column, space-around, center, 80px);
+
+                    .expert_card {
+                        width: 350px;
+                        height: fit-content;
+                        @include display(column, center, center, 0);
+
+
+                        .expert_img {
+                            width: 100%;
+                            aspect-ratio: 1/1.161;
+
+                            img {
+                                
+
+
+                            }
+
+                        }
+
+                        &:last-child {
+                            .expert_img {
+                                width: 100%;
+                                aspect-ratio: 1/1.316;
+
+                                img {}
+                            }
+                        }
+
+                        .expert_info {
+                            @include display(column, center, center, 24px);
+                            
+
+                            .expert_card_text {
+                                @include display(column, center, flex-start, 4px);
+
+                               &>div>h4 {
+                                    font-size: 23px;                                
+                                    line-height: 36px;
+                                  
+
+                                }
+
+                                &>div>p {
+                                    font-size: 14px;                                  
+                                    line-height: 130%;                                    
+                                }
+
+                            }
+
+                            .expert_btn {
+                                @include display(column, center, center, 10px);
+
+                                .learn_btn {
+                                    .btn {
+                                       
+                                        padding: 16px 32px;                                                                             
+                                        font-size: 16px;                                     
+                                        line-height: 100%;
+                                       
+                                        &:hover {
+                                            
+
+                                        }
+
+                                    }
+
+                                }
+
+                                .expert_book_btn {
+                                    .btn {
+                                        display: flex;
+                                        padding: 16px 36px;                                     
+                                        font-size: 16px;                                     
+                                        line-height: 100%;
+                                       
+                                        &:hover {
+                                            
+                                        }
+
+                                    }
+
+                                }
+                            }
+
+                        }
+
+
+                    }
+
+
+
+                }
+
+            }
+        }
+    }
+}
+
+
+#book_session_section {
+    .container {
+
+        .book_session {
+            width: 100%;
+            margin-top: 80px;
+
+            .book_session_wrapper {
+                @include display(column, center, flex-start, 32px);
+                padding: 48px;
+                border-radius: 32px;
+                background-color: #F0F9E880;
+
+                .book_img {
+                    width: 100%;
+                    aspect-ratio: 1/0.4534;
+
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+
+                }
+
+                .book_text {
+                    h2 {
+                        font-family: var(--font1);
+                        font-size: 44px;
+                        font-weight: 700;
+                        line-height: 62px;
+                        letter-spacing: 0%;
+                        color: #1E3070;
+                    }
+                }
+
+                .book_btn {
+                    align-self: center;
+
+                    .btn {
+                        display: inline-block;
+                        padding: 22px 43px;
+                        background-color: #1E3070;
+                        color: #FFFFFF;
+                        border: 1px solid #1E3070;
+                        border-radius: 8px;
+                        font-family: var(--font1);
+                        font-weight: 500;
+                        font-size: 18px;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+
+                        &:hover {
+                            border: 1.4px solid #1E3070;
+                            background-color: #E9EAF1;
+                            color: #031215;
+                        }
+                    }
+                }
+            }
+
+        }
+
+    }
+
+}
+
+}
+@media screen and (min-width: 571px){
+
+}
+@media screen and (min-width: 768px){
+
+}
+@media screen and (min-width: 992px){
+
+}
+@media screen and (min-width: 1200px){
+
+}
+@media screen and (min-width: 1420px){
+
+}

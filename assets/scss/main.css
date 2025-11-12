@@ -1,0 +1,992 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+}
+
+@font-face {
+  font-family: "MyCustomFont1";
+  src: url("/assets/fonts/SpaceGrotesk-VariableFont_wght.ttf");
+}
+@font-face {
+  font-family: "MyCustomFont2";
+  src: url("/assets/fonts/Manrope-VariableFont_wght.ttf");
+}
+:root {
+  --font1:"MyCustomFont1", sans-serif;
+  --font2:"MyCustomFont2",sans-serif ;
+}
+
+#about_practice_section .container {
+  max-width: 1770px;
+  width: 100%;
+  height: -moz-fit-content;
+  height: fit-content;
+  margin: 0 auto;
+}
+#about_practice_section .container .about_practice {
+  height: 100%;
+  width: 100%;
+  margin-top: 200px;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper {
+  border: 1px solid rgba(240, 249, 232, 0.2509803922);
+  border-radius: 32px;
+  background: rgba(240, 249, 232, 0.2509803922);
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img {
+  width: 100%;
+  aspect-ratio: 1/0.453;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: justify;
+  gap: 32px;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_title h2 {
+  font-family: var(--font1);
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 62px;
+  color: #1E3070;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: justify;
+  gap: 32px;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_text p {
+  font-family: var(--font1);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  color: #4D4D4D;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .providers_btn .btn {
+  display: inline-block;
+  border: 1px solid #1E3070;
+  padding: 25px 118px;
+  border-radius: 8px;
+  background-color: #1E3070;
+  color: #FFFFFF;
+  font-family: var(--font1);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .providers_btn .btn:hover {
+  border: 1.4px solid #1E3070;
+  background-color: #E9EAF1;
+  color: #031215;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_values {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: justify;
+  gap: 32px;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: justify;
+  gap: 24px;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card .value_title h3 {
+  font-family: var(--font1);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 46px;
+  letter-spacing: 0%;
+  color: #1E3070;
+}
+#about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card .value_text p {
+  font-family: var(--font1);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4D4D4D;
+}
+
+@media screen and (max-width: 570px) {
+  #about_practice_section .container .about_practice {
+    height: 100%;
+    width: 100%;
+    margin-top: 60px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img {
+    width: 100%;
+    aspect-ratio: 1/0.453;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_title h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .providers_btn .btn {
+    display: inline-block;
+    padding: 14px 45px;
+    font-size: 16px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card .value_title h3 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+@media screen and (min-width: 571px) {
+  #about_practice_section .container .about_practice {
+    height: 100%;
+    width: 100%;
+    margin-top: 120px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img {
+    width: 100%;
+    aspect-ratio: 1/0.453;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_title h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .providers_btn .btn {
+    display: inline-block;
+    padding: 18px 48px;
+    font-size: 16px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card .value_title h3 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+@media screen and (min-width: 768px) {
+  #about_practice_section .container .about_practice {
+    height: 100%;
+    width: 100%;
+    margin-top: 140px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img {
+    width: 100%;
+    aspect-ratio: 1/0.453;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_title h2 {
+    font-size: 40px;
+    line-height: 56px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .providers_btn .btn {
+    display: inline-block;
+    padding: 18px 48px;
+    font-size: 16px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card .value_title h3 {
+    font-size: 26px;
+    line-height: 36px;
+  }
+}
+@media screen and (min-width: 992px) {
+  #about_practice_section .container .about_practice {
+    height: 100%;
+    width: 100%;
+    margin-top: 160px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper {
+    padding: 34px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img {
+    width: 100%;
+    aspect-ratio: 1/0.453;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_title h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .providers_btn .btn {
+    display: inline-block;
+    padding: 20px 50px;
+    font-size: 16px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card .value_title h3 {
+    font-size: 26px;
+    line-height: 36px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  #about_practice_section .container .about_practice {
+    height: 100%;
+    width: 100%;
+    margin-top: 200px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper {
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img {
+    width: 100%;
+    aspect-ratio: 1/0.453;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_title h2 {
+    font-size: 44px;
+    line-height: 62px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .providers_btn .btn {
+    display: inline-block;
+    padding: 22px 50px;
+    font-size: 16px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card .value_title h3 {
+    font-size: 32px;
+    line-height: 46px;
+  }
+}
+@media screen and (min-width: 1420px) {
+  #about_practice_section .container .about_practice {
+    height: 100%;
+    width: 100%;
+    margin-top: 200px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper {
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img {
+    width: 100%;
+    aspect-ratio: 1/0.453;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .about_img img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_title h2 {
+    font-size: 44px;
+    line-height: 62px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .intro_content .intro_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_intro .providers_btn .btn {
+    display: inline-block;
+    padding: 25px 118px;
+    font-size: 16px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 32px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: justify;
+    gap: 24px;
+  }
+  #about_practice_section .container .about_practice .about_practice_wrapper .about_us_values .value_card .value_title h3 {
+    font-size: 32px;
+    line-height: 46px;
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+}
+
+@font-face {
+  font-family: "MyCustomFont1";
+  src: url("/assets/fonts/SpaceGrotesk-VariableFont_wght.ttf");
+}
+@font-face {
+  font-family: "MyCustomFont2";
+  src: url("/assets/fonts/Manrope-VariableFont_wght.ttf");
+}
+:root {
+  --font1: "MyCustomFont1", sans-serif;
+  --font2: "MyCustomFont2", sans-serif;
+}
+
+.container {
+  max-width: 1770px;
+  width: 100%;
+  height: -moz-fit-content;
+  height: fit-content;
+  margin: 0 auto;
+}
+
+#about_our_physicians {
+  width: 100%;
+}
+#about_our_physicians .container .expert_doctor {
+  border-radius: 32px;
+  background: rgba(233, 234, 241, 0.3019607843);
+  margin: 220px 0 80px 0;
+  overflow: hidden;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper {
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 220px;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_header {
+  position: relative;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_header .expert_doctor_bg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translatex(-50%);
+  width: 338px;
+  height: 338px;
+  background: radial-gradient(circle, rgba(109, 195, 28, 0.7) 0%, rgba(109, 195, 28, 0.2) 40%, transparent 70%);
+  filter: blur(110px);
+  z-index: 1;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_header .expert_doctor_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_header .expert_doctor_content p {
+  font-family: var(--font1);
+  color: #3C6B0F;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: 0%;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_header .expert_doctor_content h3 {
+  font-family: var(--font1);
+  color: #202020;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 80px;
+  letter-spacing: 0%;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  gap: 0;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card {
+  width: 525px;
+  height: -moz-fit-content;
+  height: fit-content;
+  border-radius: 24px;
+  background-color: #E9EAF1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_img {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1/1.161;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_img img {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card:last-child .expert_img {
+  width: 100%;
+  aspect-ratio: 1/1.316;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  background-color: #68749F;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  padding: 24px;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_card_text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4px;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_card_text > div > h4 {
+  font-family: var(--font1);
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: 0%;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_card_text > div > p {
+  font-family: var(--font1);
+  color: #FFFFFF;
+  size: 14px;
+  font-weight: 400;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_btn .learn_btn .btn {
+  display: flex;
+  padding: 23px 62px;
+  color: #FFFFFF;
+  background-color: #1E3070;
+  border-radius: 8px;
+  font-family: var(--font1);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 0%;
+  gap: 10px;
+  border: 1px solid #1E3070;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_btn .learn_btn .btn:hover {
+  border: 1.4px solid #1E3070;
+  background-color: #E9EAF1;
+  color: #031215;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_btn .expert_book_btn .btn {
+  display: flex;
+  padding: 23px 68px;
+  color: #FFFFFF;
+  background-color: #1E3070;
+  border-radius: 8px;
+  font-family: var(--font1);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 0%;
+  gap: 10px;
+  border: 1px solid #1E3070;
+}
+#about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_btn .expert_book_btn .btn:hover {
+  border: 1.4px solid #1E3070;
+  background-color: #E9EAF1;
+  color: #031215;
+}
+
+#book_session_section .container .book_session {
+  width: 100%;
+  margin-top: 80px;
+}
+#book_session_section .container .book_session .book_session_wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 48px;
+  border-radius: 32px;
+  background-color: rgba(240, 249, 232, 0.5019607843);
+}
+#book_session_section .container .book_session .book_session_wrapper .book_img {
+  width: 100%;
+  aspect-ratio: 1/0.4534;
+}
+#book_session_section .container .book_session .book_session_wrapper .book_img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+#book_session_section .container .book_session .book_session_wrapper .book_text h2 {
+  font-family: var(--font1);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 62px;
+  letter-spacing: 0%;
+  color: #1E3070;
+}
+#book_session_section .container .book_session .book_session_wrapper .book_btn {
+  align-self: center;
+}
+#book_session_section .container .book_session .book_session_wrapper .book_btn .btn {
+  display: inline-block;
+  padding: 22px 43px;
+  background-color: #1E3070;
+  color: #FFFFFF;
+  border: 1px solid #1E3070;
+  border-radius: 8px;
+  font-family: var(--font1);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+#book_session_section .container .book_session .book_session_wrapper .book_btn .btn:hover {
+  border: 1.4px solid #1E3070;
+  background-color: #E9EAF1;
+  color: #031215;
+}
+
+@media screen and (max-width: 570px) {
+  #about_our_physicians {
+    width: 100%;
+  }
+  #about_our_physicians .container .expert_doctor {
+    border-radius: 32px;
+    background: rgba(233, 234, 241, 0.3019607843);
+    margin: 120px 0 80px 0;
+    overflow: hidden;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper {
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_header {
+    position: relative;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_header .expert_doctor_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_header .expert_doctor_content p {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_header .expert_doctor_content h3 {
+    font-size: 32px;
+    line-height: 48px;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 80px;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card {
+    width: 350px;
+    height: -moz-fit-content;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_img {
+    width: 100%;
+    aspect-ratio: 1/1.161;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card:last-child .expert_img {
+    width: 100%;
+    aspect-ratio: 1/1.316;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_card_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_card_text > div > h4 {
+    font-size: 23px;
+    line-height: 36px;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_card_text > div > p {
+    font-size: 14px;
+    line-height: 130%;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_btn .learn_btn .btn {
+    padding: 16px 32px;
+    font-size: 16px;
+    line-height: 100%;
+  }
+  #about_our_physicians .container .expert_doctor .expert_doctor_wrapper .expert_doctor_card .expert_card .expert_info .expert_btn .expert_book_btn .btn {
+    display: flex;
+    padding: 16px 36px;
+    font-size: 16px;
+    line-height: 100%;
+  }
+  #book_session_section .container .book_session {
+    width: 100%;
+    margin-top: 80px;
+  }
+  #book_session_section .container .book_session .book_session_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 48px;
+    border-radius: 32px;
+    background-color: rgba(240, 249, 232, 0.5019607843);
+  }
+  #book_session_section .container .book_session .book_session_wrapper .book_img {
+    width: 100%;
+    aspect-ratio: 1/0.4534;
+  }
+  #book_session_section .container .book_session .book_session_wrapper .book_img img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #book_session_section .container .book_session .book_session_wrapper .book_text h2 {
+    font-family: var(--font1);
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 62px;
+    letter-spacing: 0%;
+    color: #1E3070;
+  }
+  #book_session_section .container .book_session .book_session_wrapper .book_btn {
+    align-self: center;
+  }
+  #book_session_section .container .book_session .book_session_wrapper .book_btn .btn {
+    display: inline-block;
+    padding: 22px 43px;
+    background-color: #1E3070;
+    color: #FFFFFF;
+    border: 1px solid #1E3070;
+    border-radius: 8px;
+    font-family: var(--font1);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  #book_session_section .container .book_session .book_session_wrapper .book_btn .btn:hover {
+    border: 1.4px solid #1E3070;
+    background-color: #E9EAF1;
+    color: #031215;
+  }
+}/*# sourceMappingURL=main.css.map */
