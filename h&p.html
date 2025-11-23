@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>h1,h2,h3,h4,h5,p</title>
+    <!-- <style>
+        body{
+            background-color: rgb(197, 173, 173);
+        }
+         div>h1{
+            font-size: 74px;
+            font-weight: 700px;
+            line-height: 80px;
+            letter-spacing: 0%;
+            color: #FDFDFD;
+        }
+        div>h2{
+            font-size: 64px;
+            font-weight: 800; /* Dr. Salah Eldin Mohamed font-weight: 700 */
+            line-height: 80px;
+            letter-spacing: 0%;
+            color:#202020; /*color:#6DC31C*/
+        }
+        div>h3{
+            font-size: 56px;
+            font-weight: 700;
+            line-height: 80px;
+            letter-spacing: 0%;
+            color: #202020;/*Dr. Salah Eldin Mohamed color:#1E3070*/
+        }
+        div>h4{
+            font-size:44px ;
+            font-weight: 700;
+            line-height: 62px;
+            letter-spacing: 0%;
+            color:#1E3070 ;
+
+        }
+        div>h5{
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 46px;
+            letter-spacing: 0%;
+            color: #1E3070;/*Dr. Salah Eldin Mohamed color:#202020*/
+
+        }
+        div>p{
+            font-size: 16px; /* Dr. Salah Eldin Mohamed font-size:18px , expert_card font-size: 14px*/
+            font-weight: 400;/* Dr. Salah Eldin Mohamed font-weight: 500 */
+            line-height: 140%;/*exper_card :130%, Dr. Salah Eldin Mohamed line-height:100% */
+            letter-spacing: 0%;
+            color: #202020;/*#FDFDFD* ,#4D4D4D */
+
+        } 
+
+
+
+
+
+
+
+
+    </style> -->
+    <style>
+        // 1. Map with min, preferred, max font-size
+            $text-styles: (
+            h1: (font-weight: 700, line-height: 1.08, letter-spacing: 0, color: #FDFDFD, font-size: (min: 40px, vw: 5vw, max: 74px)),
+            h2: (font-weight: 800, line-height: 1.25, letter-spacing: 0, color: #202020, font-size: (min: 32px, vw: 4vw, max: 64px)),
+            h3: (font-weight: 700, line-height: 1.43, letter-spacing: 0, color: #202020, font-size: (min: 28px, vw: 3.5vw, max: 56px)),
+            h4: (font-weight: 700, line-height: 1.41, letter-spacing: 0, color: #1E3070, font-size: (min: 22px, vw: 3vw, max: 44px)),
+            h5: (font-weight: 700, line-height: 1.44, letter-spacing: 0, color: #1E3070, font-size: (min: 18px, vw: 2.5vw, max: 32px)),
+            p:  (font-weight: 400, line-height: 1.4, letter-spacing: 0, color: #202020, font-size: (min: 12px, vw: 1.5vw, max: 16px))
+            );
+
+            // 2. Mixin for fluid font
+            @mixin text-style($element, $overrides: ()) {
+            @if map-has-key($text-styles, $element) {
+                $style: map-get($text-styles, $element);
+                $style: map-merge($style, $overrides);
+
+                font-weight: map-get($style, font-weight);
+                line-height: map-get($style, line-height);
+                letter-spacing: map-get($style, letter-spacing);
+                color: map-get($style, color);
+
+                // Fluid font-size
+                $fs: map-get($style, font-size);
+                font-size: clamp(
+                map-get($fs, min),
+                map-get($fs, vw),
+                map-get($fs, max)
+                );
+            } @else {
+                @warn "No style defined for `#{$element}`!";
+            }
+            }
+
+            // 3. Usage
+                div > h1 { @include text-style(h1); }
+                div > h2 { @include text-style(h2); }
+                div > h3 { @include text-style(h3); }
+                div > h4 { @include text-style(h4); }
+                div > h5 { @include text-style(h5); }
+                div > p  { @include text-style(p); }
+
+    </style>
+</head>
+<body>s
+    
+    
+    <div><h1> h1 tag</h1></div>
+    <div><h2>h2 tag</h2></div>
+    <div><h3>h3 tag</h3></div>
+    <div><h4>h4 tag</h4></div>
+    <div><h5>h5 tag</h5></div>
+    <div><p>paragraph</p></div>
+
+    
+</body>
+</html>

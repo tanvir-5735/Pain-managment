@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body{
+    padding: 48px 268px;
+  }
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* space between items */
+}
+
+/* NEW: wrapper holds the box-shadow */
+.accordion-wrapper {
+  border-radius: 40px;
+  box-shadow: 0px 5px 0px #191A23;
+  transition: padding 0.3s ease;
+  background-color:white;
+}
+
+/* white gap when active */
+.accordion-wrapper.active {
+  padding: 1px;
+}
+
+.accordion-item {
+  background: #f3f3f3;
+  border-radius: 40px;
+  padding: 41px 60px;
+  border: 1px solid #1E3070;
+  transition: background 0.3s;
+}
+
+/* Active background */
+.accordion-item.active {
+  background-color: #1E3070;
+}
+
+.accordion-header {
+  width: 100%;
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 0;
+}
+
+.acc-number {
+  font-size: 46px;
+  font-weight: 700;
+  color: #1d2a6d;
+  margin-right: 20px;
+}
+.accordion-item.active .acc-number{
+  color:#ffff;
+}
+
+
+.acc-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1d2a6d;
+  flex: 1;
+  text-align: left;
+}
+.accordion-item.active .acc-title{
+  color:#ffff;
+}
+
+.acc-icon {
+  font-size: 44px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #1d2a6d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1d2a6d;
+  transition: transform 0.3s, color 0.3s;
+  background: #ffff;
+}
+
+.accordion-item.active .acc-icon {
+  color: #1d2a6d;
+}
+
+.accordion-body {
+  max-height: 0;
+  overflow: hidden;
+  line-height: 1.6;
+  font-size: 18px;
+  color: #ffff;
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  transition: max-height 0.6s ease;
+}
+
+/* line between header & body when open */
+.accordion-item.active .accordion-body {
+  border-top: 1px solid #ccc;
+  margin-top: 15px;
+  padding-top: 15px;
+  transition: max-height 0.6s ease;
+}
+</style>
+</head>
+<body>
+
+<div class="accordion">
+
+  <div class="accordion-wrapper">
+    <div class="accordion-item">
+      <button class="accordion-header">
+        <span class="acc-number">01</span>
+        <span class="acc-title">What are common causes of neck pain?</span>
+        <span class="acc-icon">+</span>
+      </button>
+      <div class="accordion-body">
+        Neck pain is often caused by muscle strain, poor posture, arthritis, or disc issues.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-wrapper">
+    <div class="accordion-item">
+      <button class="accordion-header">
+        <span class="acc-number">02</span>
+        <span class="acc-title">When should I see a doctor for neck pain?</span>
+        <span class="acc-icon">+</span>
+      </button>
+      <div class="accordion-body">
+        You should see a doctor if pain lasts more than a week, spreads to the arm, or causes numbness.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+document.querySelectorAll(".accordion-header").forEach(button => {
+  button.addEventListener("click", () => {
+    const item = button.parentElement;
+    const wrapper = item.parentElement;
+    const body = item.querySelector(".accordion-body");
+    const icon = button.querySelector(".acc-icon");
+
+    // Close other items
+    document.querySelectorAll(".accordion-wrapper").forEach(w => {
+      if (w !== wrapper) {
+        w.classList.remove("active");
+        w.querySelector(".accordion-item").classList.remove("active");
+        w.querySelector(".accordion-body").style.maxHeight = null;
+        w.querySelector(".acc-icon").textContent = "+";
+      }
+    });
+
+    // Toggle current
+    wrapper.classList.toggle("active"); // adds 2px gap
+    item.classList.toggle("active");
+
+    if (item.classList.contains("active")) {
+      body.style.maxHeight = body.scrollHeight + "px";
+      icon.textContent = "-";
+    } else {
+      body.style.maxHeight = null;
+      icon.textContent = "+";
+    }
+  });
+});
+</script>
+
+</body>
+</html>

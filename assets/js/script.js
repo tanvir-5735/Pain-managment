@@ -24,3 +24,35 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
     });
+
+//+- ----toggle------//
+document.querySelectorAll(".accordion-header").forEach(button => {
+  button.addEventListener("click", () => {
+    const item = button.parentElement;
+    const wrapper = item.parentElement;
+    const body = item.querySelector(".accordion-body");
+    const icon = button.querySelector(".acc-icon");
+
+    // Close other items
+    document.querySelectorAll(".accordion-wrapper").forEach(w => {
+      if (w !== wrapper) {
+        w.classList.remove("active");
+        w.querySelector(".accordion-item").classList.remove("active");
+        w.querySelector(".accordion-body").style.maxHeight = null;
+        w.querySelector(".acc-icon").textContent = "+";
+      }
+    });
+
+    // Toggle current
+    wrapper.classList.toggle("active"); // adds 2px gap
+    item.classList.toggle("active");
+
+    if (item.classList.contains("active")) {
+      body.style.maxHeight = body.scrollHeight + "px";
+      icon.textContent = "-";
+    } else {
+      body.style.maxHeight = null;
+      icon.textContent = "+";
+    }
+  });
+});

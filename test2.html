@@ -6,23 +6,29 @@
     <title>Document</title>
   
     <style>
+      *{
+        text-decoration: none;
+      }
         
      body{
             background-color: rgb(65, 145, 145);
             padding:300px 100px;
         }
 .expert_card{
- 
-  width: 525px;
-  height: fit-content;
+  max-width: 525px;
+  min-width: 350px;
+  width: 100%;
+  aspect-ratio: 1/1.161;
   border-radius: 24px;
   background-color: #E9EAF1;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
+  align-items: center;
 }
 .expert_img{
-    height: 293px;
+    width: 100%;
+    aspect-ratio: 1/.746;
     position: relative;
 }
 .expert_card .expert_img img{
@@ -31,20 +37,34 @@ bottom: 0;
 left:50%;
 transform: translateX(-50%);
 z-index: 1;
+max-width: 460px;
+min-width:280px;
+width: 100%;
+aspect-ratio: 1/1.161;
+
+
+
 }
 
 
 .expert_info{
- height: 293px;
+ 
+ width: 100%;
+ aspect-ratio: 1/0.3695;
   display: flex;
   flex-direction: column;
   background-color:#68749F ;
   border-bottom-left-radius:24px ;
   border-bottom-right-radius:24px ;
-  padding:0 24px ;
-  gap: 24px;
-  z-index: 10;
+
 }
+.expert_info_wrapper{
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap:24px;
+}
+
 .expert_card_text{
   display: flex;
   flex-direction: column;
@@ -68,7 +88,6 @@ z-index: 1;
   letter-spacing: 0%;
 }
 .expert_btn{
-  position:relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -76,12 +95,13 @@ z-index: 1;
 }
 .learn_btn .btn{
   display: flex;
-  padding: 23px 62px;
+  padding: calc(8px + 1vw) calc(16px + 1vw);
   color: #FFFFFF;
   background-color: #1E3070;
   border-radius: 8px;
   font-family: var(--font1);
-  font-size: 18px;
+  font-size: calc(16px + 0.5vw);
+  white-space: nowrap;
   font-weight: 500;
   line-height: 100%;
   letter-spacing: 0%;
@@ -90,12 +110,13 @@ z-index: 1;
 }
 .expert_book_btn .btn{
    display: flex;
-  padding: 23px 68px;
+  padding: calc(8px + 1vw) calc(16px + 1.25vw);
   color: #FFFFFF;
   background-color: #1E3070;
   border-radius: 8px;
   font-family: var(--font1);
-  font-size: 18px;
+  font-size: calc(16px + 0.5vw);
+  white-space: nowrap;
   font-weight: 500;
   line-height: 100%;
   letter-spacing: 0%;
@@ -111,6 +132,7 @@ z-index: 1;
                         <div class="expert_card">
                             <div class="expert_img"><img src="assets/images/doctor1.png" alt=""></div>
                             <div class="expert_info">
+                              <div class="expert_info_wrapper">
                                 <div class="expert_card_text">
                                     <div>
                                         <h4> Dr. Hossam Eldin Mohamed </h4>
@@ -126,6 +148,9 @@ z-index: 1;
                                     </div>
 
                                 </div>
+
+                              </div>
+                                
 
                             </div>
 
